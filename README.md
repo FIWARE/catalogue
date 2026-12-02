@@ -137,9 +137,10 @@ are available:
 -   The [Scorpio Broker](https://github.com/ScorpioBroker/ScorpioBroker) Generic Enabler runs all-in-one or as
     individually scalable microservices over a message bus (Kafka, MQTT or RabbitMQ). Current state and temporal
     history in PostgreSQL with PostGIS; distributed and federated deployments through registrations.
--   The [Stellio Context Broker](https://github.com/stellio-hub/stellio-context-broker) Generic Enabler is a set of
-    microservices decoupled by Kafka. Current state and temporal history in PostgreSQL with TimescaleDB and PostGIS;
-    optional OpenID Connect authentication and fine-grained authorization (Keycloak).
+-   The [Stellio Context Broker](https://github.com/stellio-hub/stellio-context-broker) Generic Enabler is an NGSI-LD
+    Broker backed by PostgreSQL with TimescaleDB and PostGIS, which can also ingest high-throughput IoT telemetry
+    through Kafka. Federation support is partial but progressing, and an optional Keycloak integration provides
+    fine-grained, entity-level access control.
 -   The [coraine](https://github.com/SEAMWARE/coraine) Incubated Generic Enabler is a high-performance, single-process,
     multi-threaded broker in which storage, temporal history, protocol bridges and authorization are plugins chosen at
     startup. Current state and temporal history in MongoDB, TimescaleDB (history only) or an in-process store (in RAM
