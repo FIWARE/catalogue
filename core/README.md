@@ -20,7 +20,7 @@ To learn more about Core Context Management Enablers, check out the
 ![](https://img.shields.io/github/commits-since/telefonicaid/fiware-orion/latest.svg)
 
 | :octocat: [Git Repository](https://github.com/telefonicaid/fiware-orion/) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/orion) | :books: [Documentation](https://fiware-orion.rtfd.io) | :mortar_board: [Academy](https://fiware-academy.readthedocs.io/en/latest/core/orion) | :dart: [Roadmap](https://github.com/telefonicaid/fiware-orion/blob/master/doc/roadmap.md) |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
 
 
 #### What is Orion?
@@ -130,8 +130,7 @@ available as history information through the temporal interface.
 ![](https://img.shields.io/github/commits-since/FIWARE/context.Orion-LD/latest.svg)
 
 | :octocat: [Git Repository](https://github.com/FIWARE/context.Orion-LD/) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/orion-ld) | :books: [Documentation](https://github.com/FIWARE/context.Orion-LD/tree/develop/doc/manuals-ld) | :mortar_board: [Academy](https://fiware-academy.readthedocs.io/en/latest/core/orion-ld) | :dart: [Roadmap](https://github.com/FIWARE/context.Orion-LD/blob/develop/doc/roadmap.md) |
-| ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-
+| ----------------------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
 
 #### What is Orion-LD?
 
@@ -168,38 +167,36 @@ tools and combined with other information.
 | :octocat: [Git Repository](https://github.com/stellio-hub/stellio-context-broker/) | :whale: [Docker Hub](https://hub.docker.com/orgs/stellio/repositories/) | :books: [Documentation](https://stellio.rtfd.io/) |
 | ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------- |
 
-
 #### What is Stellio?
 
-Stellio is a NGSI-LD context broker implementing the API specification published by the ETSI Industry Specification
+Stellio is a NGSI-LD context broker implementing the API specification published by the ETSI Industry Specification 
 Group for Context Information Management (ISG CIM). Context information means any piece of data which is contextualized
-in time, space and in relation to other data through linked data principles.
+in time, space and in relation to other data through linked data principles.  
 
 Stellio is built around a Kafka message broker for improved extensibility, scalability and decoupling of services. These
-services embed a PostgreSQL database for context management, enhanced with timeseries (Timescale) and geospatial
-(PostGIS) extensions to efficiently manage temporal and geospatial properties.
+services embed a PostgreSQL database for context management, enhanced with timeseries (Timescale) and geospatial (PostGIS)
+extensions to efficiently manage temporal and geospatial properties. 
 
-Stellio, developed in Kotlin, is also built upon the Spring Boot and Spring Cloud frameworks. It is based on a modular
-architecture and follows the reactive and functional paradigms.
+Stellio, developed in Kotlin, is also built upon the Spring Boot and Spring Cloud frameworks. It is based on a modular 
+architecture and follows the reactive and functional paradigms. 
 
-Stellio acts as a central broker and is currently adding support for distributed operations. It supports major
-operations on context information, subscriptions and temporal queries. It does not aim to support NGSIv1 and NGSIv2
-specifications.
+Stellio acts as a central broker and is currently adding support for distributed operations. It supports major 
+operations on context information, subscriptions and temporal queries. It does not aim to support NGSIv1 and NGSIv2 specifications. 
 
 #### Why use Stellio?
 
-Stellio is a mature and robust context broker deployed in many production environments. It is thoroughly tested and has
-a clean code base backed by strong quality and security checks.
+Stellio is a mature and robust context broker deployed in many production environments. It is thoroughly tested 
+and has a clean code base backed by strong quality and security checks. 
 
-In addition, Stellio includes the support of the NGSI-LD API for querying the temporal evolution of entities, as long as
-the interface for performing geospatial queries. The included Timescale and PostGIS extensions of the well-known
-PostgreSQL database allow efficient queries while allowing off-the-shelves storing of large volumes of historical data.
+In addition, Stellio includes the support of the NGSI-LD API for querying the temporal evolution of entities, as long 
+as the interface for performing geospatial queries. The included Timescale and PostGIS extensions of the well-known 
+PostgreSQL database allow efficient queries while allowing off-the-shelves storing of large volumes of historical data.  
 
-By leveraging the Spring Cloud features, it can easily be deployed in cloud native environments.
+By leveraging the Spring Cloud features, it can easily be deployed in cloud native environments. 
 
-Finally, Stellio has native but optional support for authentication (based on the OpenID Connect and OAuth2 protocols)
-and authorization. It is currently validated with the use of Keycloak as the complementary identity and access
-management solution.
+Finally, Stellio has native but optional support for authentication (based on the OpenID Connect and OAuth2 protocols) 
+and authorization. It is currently validated with the use of Keycloak as the complementary identity and access management
+solution. 
 
 ---
 
@@ -215,7 +212,6 @@ management solution.
 | :octocat: [Git Repository](https://github.com/SEAMWARE/coraine) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/seamware/coraine) | :books: [Documentation](https://coraine.readthedocs.io) | :dart: [Roadmap](https://coraine.readthedocs.io/en/latest/roadmap.html) |
 | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
 
-
 #### What is coraine?
 
 coraine is a high-performance NGSI-LD Context Broker that implements the NGSI-LD API as published by ETSI TC DATA:
@@ -226,7 +222,8 @@ coraine is a high-performance NGSI-LD Context Broker that implements the NGSI-LD
 [ETSI TS 104 243](https://www.etsi.org/deliver/etsi_ts/104200_104299/104243/01.01.01_60/ts_104243v010101p.pdf) V1.1.1
 (MQTT Notification Binding), which supersede ETSI GS CIM 009. It covers entities, batch operations, subscriptions and
 notifications, context source registrations and distributed operations, the temporal representation of entities, and
-JSON-LD `@context` handling. It is validated against the ETSI NGSI-LD conformance test suite.
+JSON-LD `@context` handling. It is validated against the ETSI
+NGSI-LD conformance test suite.
 
 coraine is plugin-driven. The broker core holds the NGSI-LD protocol logic, the JSON-LD engine and the subscription
 matcher; everything around it is a plugin, selected by command-line options at startup:
@@ -246,10 +243,10 @@ plugin, without forking the broker.
 
 coraine is built for performance and a small footprint. With its in-process store, a complete broker adds 4.8 MiB to a
 machine, idles at 17 MiB of RAM, starts in about 10 ms and needs no other service running: no external database is
-required, and temporal history can live in the same process. On a single CPU core of a \$1000 laptop (AMD Ryzen 9
-8940HX) it serves **280,000 entities per second** (14,000 query requests, 20 entities each) and over **100,000 attribute
-updates (PATCH) per second** (release 0.8, in-process store persisted to disk, 2026-11). The same binary scales from an
-edge gateway to a production deployment backed by MongoDB, on amd64 and arm64.
+required, and temporal history can live in the same process. On a single CPU core of a $1000 laptop (AMD Ryzen 9
+8940HX) it serves **280,000 entities per second** (14,000 query requests, 20 entities each) and over **100,000
+attribute updates (PATCH) per second** (release 0.8, in-process store persisted to disk, 2026-11). The same binary
+scales from an edge gateway to a production deployment backed by MongoDB, on amd64 and arm64.
 
 The plugin architecture lets integrators decide where data lives and how the broker talks to the world (field buses,
 robotics middleware, data spaces) while the NGSI-LD core stays unchanged. coraine follows the current version of the
@@ -268,7 +265,7 @@ the Apache License 2.0, as multi-arch container images on quay.io and as Debian/
 ![](https://img.shields.io/github/commits-since/ging/fiware-draco/latest.svg)
 
 | :octocat: [Git Repository](https://github.com/ging/fiware-draco) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/draco) | :books: [Documentation](https://fiware-draco.rtfd.io) | :mortar_board: [Academy](https://fiware-academy.readthedocs.io/en/latest/core/draco) | :dart: [Roadmap](https://github.com/ging/fiware-draco/blob/master/docs/roadmap.md) |
-| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
 
 
 #### What is Draco?
@@ -342,7 +339,7 @@ conclusions as to the state of your smart solution and bring value to your solut
 ![](https://img.shields.io/github/last-commit/orchestracities/ngsi-timeseries-api.svg)
 
 | :octocat: [Git Repository](https://github.com/orchestracities/ngsi-timeseries-api/) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/quantumleap) | :books: [Documentation](https://quantumleap.rtfd.io/) | :mortar_board: [Academy](https://fiware-academy.readthedocs.io/en/latest/core/quantum-leap) | :dart: [Roadmap](https://github.com/orchestracities/ngsi-timeseries-api/blob/master/docs/roadmap.md) |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 
 
 #### What is QuantumLeap?
@@ -379,7 +376,7 @@ The **QuantumLeap** project is part of [FIWARE](https://fiware.org/) and will be
 ![](https://img.shields.io/github/tag/FIWARE/CanisMajor.svg)
 
 | :octocat: [Git Repository](https://github.com/FIWARE/CanisMajor/) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/canis-major) | :books: [Documentation](https://fiware.github.io/CanisMajor/) |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------- |
 
 
 #### What is Canis Major?
@@ -413,7 +410,7 @@ Canis Major aims to make the integration of DLT's easier in "Powered By FIWARE" 
 ![](https://img.shields.io/github/commits-since/ficodes/ngsijs/latest.svg)
 
 | :octocat: [Git Repository](https://github.com/ficodes/ngsijs) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/ngsiproxy) | :books: [Site](http://ficodes.github.io/ngsijs/stable/NGSI.html) |
-| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| ------------------------------------------------------------- | ----------- | ---------------------------------------------------------------- |
 
 
 #### What is NGSI.js?
@@ -461,6 +458,7 @@ Python environment. Python is currently one of the most used programming languag
 scientific libraries for data processing and visualization. This connector is able to open a communication path between
 these two instruments and to combine the advantages they provide at a minimal development cost.
 
+
 ---
 
 <a name="apollo"/>
@@ -472,24 +470,23 @@ these two instruments and to combine the advantages they provide at a minimal de
 ![](https://img.shields.io/github/release-date/FIWARE/apollo.svg)
 ![](https://img.shields.io/github/commits-since/FIWARE/apollo/latest.svg)
 
-| :octocat: [Git Repository](https://github.com/FIWARE/apollo) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/apollo) | :books: [Documentation](https://github.com/FIWARE/apollo/README.md) | :dart: **T.B.D** |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------- |
+| :octocat: [Git Repository](https://github.com/FIWARE/apollo) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/fiware/apollo) | :books: [Documentation](https://github.com/FIWARE/apollo/README.md) | :dart: **T.B.D**|
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 
 
 #### What is FIWARE Apollo?
 
-In order to allow an NGSI-LD broker to receive data sent through subscriptions by another broker, Apollo translates
-notifications into entity creation or update requests at the NGSI-LD API. For every entity received in the data-part of
-a notification, the proxy first tries a POST `/entities/{entityId}/attrs/` to update(and overwrite the properties) the
-entity. If **404 - NOT FOUND** is returned by the broker, the proxy will try to create the entity via POST `/entities`.
+In order to allow an NGSI-LD broker to receive data sent through subscriptions by another broker, Apollo translates notifications 
+into entity creation or update requests at the NGSI-LD API. For every entity received in the data-part of a notification, the proxy 
+first tries a POST `/entities/{entityId}/attrs/` to update(and overwrite the properties) the entity. If **404 - NOT FOUND** is returned 
+by the broker, the proxy will try to create the entity via POST `/entities`.
 
 #### Why use the FIWARE Apollo?
 
-Within data spaces it may be necessary to duplicate entity information across multiple brokers. For example, a receiving
-broker may use the raw data provided via a subscription, process it to add value and then offer additional insights on
-that data. By using a _subscribe-and-duplicate_ mechanism, the data is automatically generated within a protected
-context broker and it is possible to permit access via a known protected data entrypoint which then adds data to a
-context broker.
+Within data spaces it may be necessary to duplicate entity information across multiple brokers. For example, a receiving broker
+may use the raw data provided via a subscription, process it to add value and then offer additional insights on that data. By 
+using a _subscribe-and-duplicate_ mechanism, the data is automatically generated within a protected context broker and 
+it is possible to permit access via a known protected data entrypoint which then adds data to a context broker.
 
 ---
 
@@ -502,22 +499,20 @@ context broker.
 ![](https://img.shields.io/github/release-date/Engineering-Research-and-Development/o2k-connector.svg)
 ![](https://img.shields.io/github/commits-since/Engineering-Research-and-Development/o2k-connector/latest.svg)
 
-| :octocat: [Git Repository](https://github.com/Engineering-Research-and-Development/o2k-connector) | :whale: **T.B.D** | :books: [Documentation](Engineering-Research-and-Development/o2k-connector/README.md) | :dart: **T.B.D** |
-| ------------------------------------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------------------------- | ---------------- |
-
+| :octocat: [Git Repository](https://github.com/Engineering-Research-and-Development/o2k-connector) | :whale: **T.B.D** | :books: [Documentation](Engineering-Research-and-Development/o2k-connector/README.md) | :dart: **T.B.D**|
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 
 #### What is the O2K-Connector?
 
-O2K-Connector is a lightweight connector, written in Python, that enables context data sharing from Orion Context Broker
-towards Apache Kafka, supporting both NGSI-V2 and NGSI-LD interfaces. The connector supports both HTTP and MQTT
-protocols communication to be easily integrated in the most common industrial scenarios.
+O2K-Connector is a lightweight connector, written in Python, that enables context data sharing from Orion Context Broker 
+towards Apache Kafka, supporting both NGSI-V2 and NGSI-LD interfaces. The connector supports both HTTP and MQTT protocols 
+communication to be easily integrated in the most common industrial scenarios.
 
 #### Why use the O2K-Connector?
-
-Using O2K-Connector offers several benefits. Firstly, it simplifies the integration process between FIWARE and Apache
-technologies by providing an efficient solution for data forwarding, eliminating the need for complex and time-consuming
-custom integration efforts. Secondly, O2K-Connector ensures reliable and scalable data transfer, allowing for real-time
-processing and analysis of data in Apache Kafka by supporting the faster and lighter MQTT Orion subscription.
+Using O2K-Connector offers several benefits. Firstly, it simplifies the integration process between FIWARE and Apache 
+technologies by providing an  efficient solution for data forwarding, eliminating the need for complex and time-consuming 
+custom integration efforts. Secondly, O2K-Connector ensures reliable and scalable data transfer, allowing for real-time 
+processing and analysis of data in Apache Kafka by supporting the faster and lighter MQTT  Orion subscription.
 
 <a name="filip"/>
 
@@ -528,38 +523,30 @@ processing and analysis of data in Apache Kafka by supporting the faster and lig
 ![](https://img.shields.io/github/release-date/RWTH-EBC/FiLiP.svg)
 ![](https://img.shields.io/github/commits-since/RWTH-EBC/FiLiP/latest.svg)
 
-| :octocat: [Git Repository](https://github.com/RWTH-EBC/FiLiP) | :whale: **N/A** | :books: [Documentation](https://github.com/RWTH-EBC/FiLiP/README.md) | :dart: **T.B.D** |
-| ------------------------------------------------------------- | --------------- | -------------------------------------------------------------------- | ---------------- |
-
+| :octocat: [Git Repository](https://github.com/RWTH-EBC/FiLiP) | :whale: **N/A** | :books: [Documentation](https://github.com/RWTH-EBC/FiLiP/README.md) | :dart: **T.B.D**|
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 
 #### What is FiLip?
 
-FiLiP (FIWARE Library for Python) is a python software development kit (SDK) for accelerating the development of web
-services that use Fiware's Generic Enablers (GEs) as backend.
+FiLiP (FIWARE Library for Python) is a python software development kit (SDK) for accelerating the development of web services that use Fiware's Generic Enablers (GEs) as backend.
 
-It is mainly based on the Pydantic package which is a sophisticated library for data validation and settings management
-using python type annotations. Pydantic enforces type hints at runtime, and provides user friendly errors when data is
-invalid. We mainly use the Pydantic model to build our own data model structure required for efficient data model
-parsing and validation and interaction with FIWARE services' RestAPIs.
+It is mainly based on the Pydantic package which is a sophisticated library for data validation and settings management using python type annotations. Pydantic enforces type hints at runtime, and provides user friendly errors when data is invalid. We mainly use the Pydantic model to build our own data model structure required for efficient data model parsing and validation and interaction with FIWARE services' RestAPIs.
 
-For API interaction, FiLiP relies on the well-known requests package. It is important to understand that we do not in
-any way restrict any features of requests.
+For API interaction, FiLiP relies on the well-known requests package. It is important to understand that we do not in any way restrict any features of requests.
 
-Furthermore, FiLiP is designed to help with the fast development of FIWARE-based applications and avoid hundreds of
-lines of boilerplate, but it cannot substitute learning the basic concepts behind the used FIWARE components.
+Furthermore, FiLiP is designed to help with the fast development of FIWARE-based applications and avoid hundreds of lines of boilerplate, but it cannot substitute learning the basic concepts behind the used FIWARE components.
 
-Currently, FiLiP supports APIs from Orion, LD-Brokers, IoT-Agents and Quantumleap.
+Currently, FiLiP supports APIs from Orion, LD-Brokers, IoT-Agents and Quantumleap. 
 
 #### Why use FiLip?
 
-The motivation for creating a client library rather than relying on an auto-generated from the Open API spec is as
-follows:
+The motivation for creating  a client library rather than relying on an auto-generated from the Open API spec is as follows:
 
 -   Auto-generated code tends to become rather bulky and its quality strongly depends on the provided input data.
 -   Manipulating generated code can result in a big hassle for maintenance if additional features need to be integrated.
--   The underlying NGSI (Next Generation Service Interface) for FIWARE is a rather generic specification. Hence,
-    generated models may also be of generic types as lists and dicts in Python. So there is no real benefit.
-    Furthermore, there is no chance for reasonable validation and error handling.
+-   The underlying NGSI (Next Generation Service Interface) for FIWARE is a rather generic specification. Hence, generated models
+    may also be   of generic types as lists and dicts in Python. So there is no real benefit. Furthermore, there is no chance for
+    reasonable validation and error handling.
 
 <a name="entirety"/>
 
@@ -570,28 +557,20 @@ follows:
 ![](https://img.shields.io/github/release-date/N5GEH/n5geh.tools.entirety.svg)
 ![](https://img.shields.io/github/commits-since/N5GEH/n5geh.tools.entirety/latest.svg)
 
-| :octocat: [Git Repository](https://github.com/N5GEH/n5geh.tools.entirety) | :whale: [Docker](https://ghcr.io/n5geh/n5geh.tools.entirety) | :books: [Documentation](https://github.com/N5GEH/n5geh.tools.entirety/README.md) | :dart: **T.B.D** |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------------------------- | ---------------- |
-
+| :octocat: [Git Repository](https://github.com/N5GEH/n5geh.tools.entirety) | :whale: [Docker](https://ghcr.io/n5geh/n5geh.tools.entirety) | :books: [Documentation](https://github.com/N5GEH/n5geh.tools.entirety/README.md) | :dart: **T.B.D**|
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 
 #### What is Entirety?
 
-Entirety is a web-based graphical user interface (GUI) meant to provide easy access to some of FIWARE's Generic Enablers
-(GE) without requiring deeper knowledge on their APIs: Context Brokers like Orion and the IoT Agent JSON. Entirety is
-python-based and relies on the FIWARE Library for Python (FiLiP) for the communication with the GE APIs.
+Entirety is a web-based graphical user interface (GUI) meant to provide easy access to some of FIWARE's Generic Enablers (GE) without requiring deeper knowledge on their APIs: Context Brokers like Orion and the IoT Agent JSON. Entirety is python-based and relies on the FIWARE Library for Python (FiLiP) for the communication with the GE APIs.
 
-Entirety holds modules (as displayed on the left hand side of the GUI) providing features to perform CRUD (create, read,
-update, delete) operations to entities in the Context Broker, devices in the IoT Agent, and subscriptions /
-notifications to QuantumLeap or other applications. Furthermore, Entirety provides a graphical overview of the semantic
-relationships between entities in the Semantics module as well as a store for standardized data models that can be
-either created or imported from external sources.
+Entirety holds modules (as displayed on the left hand side of the GUI) providing features to perform CRUD (create, read, update, delete) operations to entities in the Context Broker, devices in the IoT Agent, and subscriptions / notifications to QuantumLeap or other applications. Furthermore, Entirety provides a graphical overview of the semantic relationships between entities in the Semantics module as well as a store for standardized data models that can be either created or imported from external sources.
 
 #### Why use Entirety?
 
-Entirety simplifies the process of updating context data and displays relationships between entities allowing for
-simpler interactions between components.
+Entirety simplifies the process of updating context data and displays relationships between entities allowing for simpler interactions between components.
 
----
+----
 
 ### Kafnus
 
@@ -602,7 +581,7 @@ simpler interactions between components.
 
 Kafnus is a smart city data persistence system, designed as a modern replacement for Cygnus, built on top of Kafka.
 
-It processes NGSI notifications from the Context Broker (CB) and stores them in PostGIS and MongoDB, leveraging
-technologies like Kafka Stream, Kafka Connect, and custom connectors.
+It processes NGSI notifications from the Context Broker (CB) and stores them in PostGIS and MongoDB, leveraging technologies like Kafka Stream, Kafka Connect, and custom connectors.
 
 This project is part of FIWARE. For more information check the FIWARE Catalogue entry for the Core Context Management.
+
