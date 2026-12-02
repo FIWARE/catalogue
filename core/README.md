@@ -229,7 +229,7 @@ coraine is plugin-driven. The broker core holds the NGSI-LD protocol logic, the 
 matcher; everything around it is a plugin, selected by command-line options at startup:
 
 -   **Current-state storage**: MongoDB, or `corDB`, an in-process store kept in memory or on disk
--   **Temporal history**: TimescaleDB or `corDB`
+-   **Temporal history**: MongoDB, TimescaleDB or `corDB`
 -   **Bridges** to other protocols and systems: DDS, MQTT, Modbus, OPC UA, CKAN, and an in-process complex event
     processing rules engine
 -   **Transports**: the NGSI-LD API and its notifications over WebSocket
