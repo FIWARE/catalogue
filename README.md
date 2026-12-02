@@ -137,6 +137,8 @@ are available:
     Broker which can also be used in federated environments.
 -   The [Stellio Context Broker](https://github.com/stellio-hub/stellio-context-broker) Generic Enabler is another
     alternative NGSI-LD Broker which can also be used in federated environments and implements an optional Keycloak connection allowing fine-grained access control to the NGSI-LD entities.
+-   The [coraine](https://github.com/SEAMWARE/coraine) Incubated Generic Enabler is a high-performance, plugin-driven
+    NGSI-LD Broker: storage, temporal history, protocol bridges and authorization are plugins chosen at startup.
     
     
 ##### NGSI-LD Context Broker Feature Comparison
