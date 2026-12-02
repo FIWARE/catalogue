@@ -131,12 +131,20 @@ The following Context Broker implementations, supporting the ETSI
 [NGSI-LD 1.3.1. API specification or higher](https://www.etsi.org/standards#page=1&search=Context%20Information&title=1&etsiNumber=1&content=1&version=1&onApproval=1&published=1&historical=1&startDate=2020-01-01&endDate=2021-11-23&harmonized=0&keyword=&TB=854&stdType=&frequency=&mandate=&collection=&sort=1)
 are available:
 
--   The [Orion-LD Context Broker](https://github.com/FIWARE/context.Orion-LD) Generic Enabler is a NGSI-LD Broker, which
-    supports both NGSI-LD and the NGSI-v2 APIs.
--   The [Scorpio Broker](https://github.com/ScorpioBroker/ScorpioBroker) Generic Enabler is an alternative NGSI-LD
-    Broker which can also be used in federated environments.
--   The [Stellio Context Broker](https://github.com/stellio-hub/stellio-context-broker) Generic Enabler is another
-    alternative NGSI-LD Broker which can also be used in federated environments and implements an optional Keycloak connection allowing fine-grained access control to the NGSI-LD entities.
+-   The [Orion-LD Context Broker](https://github.com/FIWARE/context.Orion-LD) Generic Enabler is a single-process,
+    multi-threaded NGSI-LD broker that also serves the NGSI-v2 API. Current state in MongoDB, temporal history in
+    PostgreSQL; MQTT notifications and Kafka ingestion.
+-   The [Scorpio Broker](https://github.com/ScorpioBroker/ScorpioBroker) Generic Enabler runs all-in-one or as
+    individually scalable microservices over a message bus (Kafka, MQTT or RabbitMQ). Current state and temporal
+    history in PostgreSQL with PostGIS; distributed and federated deployments through registrations.
+-   The [Stellio Context Broker](https://github.com/stellio-hub/stellio-context-broker) Generic Enabler is an NGSI-LD
+    Broker backed by PostgreSQL with TimescaleDB and PostGIS, which can also ingest high-throughput IoT telemetry
+    through Kafka. Federation support is partial but progressing, and an optional Keycloak integration provides
+    fine-grained, entity-level access control.
+-   The [coraine](https://github.com/SEAMWARE/coraine) Incubated Generic Enabler is a high-performance, single-process,
+    multi-threaded broker in which storage, temporal history, protocol bridges and authorization are plugins chosen at
+    startup. Current state and temporal history in MongoDB, TimescaleDB (history only) or an in-process store (in RAM
+    or on disk); bridges to DDS, MQTT, OPC UA and Modbus.
     
     
 ##### NGSI-LD Context Broker Feature Comparison

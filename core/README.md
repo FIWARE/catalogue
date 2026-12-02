@@ -200,6 +200,61 @@ solution.
 
 ---
 
+<a name="coraine"/>
+
+### :seedling: coraine (Incubated)
+
+[![](https://fiware.github.io/catalogue/badges/chapters/core.svg)](./README.md)
+![License](https://img.shields.io/github/license/SEAMWARE/coraine.svg)
+![](https://img.shields.io/github/release-date/SEAMWARE/coraine.svg)
+![](https://img.shields.io/github/commits-since/SEAMWARE/coraine/latest.svg)
+
+| :octocat: [Git Repository](https://github.com/SEAMWARE/coraine) | <img style="height:1em" src="https://quay.io/static/img/quay_favicon.png"/> [quay.io](https://quay.io/repository/seamware/coraine) | :books: [Documentation](https://coraine.readthedocs.io) | :dart: [Roadmap](https://coraine.readthedocs.io/en/latest/roadmap.html) |
+| --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
+
+#### What is coraine?
+
+coraine is a high-performance NGSI-LD Context Broker that implements the NGSI-LD API as published by ETSI TC DATA:
+[ETSI TS 104 175](https://www.etsi.org/deliver/etsi_ts/104100_104199/104175/01.01.01_60/ts_104175v010101p.pdf) V1.1.1
+(Core API),
+[ETSI TS 104 176](https://www.etsi.org/deliver/etsi_ts/104100_104199/104176/01.01.01_60/ts_104176v010101p.pdf) V1.1.1
+(HTTP Binding) and
+[ETSI TS 104 243](https://www.etsi.org/deliver/etsi_ts/104200_104299/104243/01.01.01_60/ts_104243v010101p.pdf) V1.1.1
+(MQTT Notification Binding), which supersede ETSI GS CIM 009. It covers entities, batch operations, subscriptions and
+notifications, context source registrations and distributed operations, the temporal representation of entities, and
+JSON-LD `@context` handling. It is validated against the ETSI
+NGSI-LD conformance test suite.
+
+coraine is plugin-driven. The broker core holds the NGSI-LD protocol logic, the JSON-LD engine and the subscription
+matcher; everything around it is a plugin, selected by command-line options at startup:
+
+-   **Current-state storage**: MongoDB, or `corDB`, an in-process store kept in memory or on disk
+-   **Temporal history**: MongoDB, TimescaleDB or `corDB`
+-   **Bridges** to other protocols and systems: DDS, MQTT, Modbus, OPC UA, CKAN, and an in-process complex event
+    processing rules engine
+-   **Transports**: the NGSI-LD API and its notifications over WebSocket
+-   **Authorization**: access tokens and ODRL policies of the FIWARE Data Space Connector, decided inside the broker
+-   **Extra API surfaces**: admin and operations endpoints
+
+Each plugin category is a documented driver interface, so supporting a new database or protocol means writing one
+plugin, without forking the broker.
+
+#### Why use coraine?
+
+coraine is built for performance and a small footprint. With its in-process store, a complete broker adds 4.8 MiB to a
+machine, idles at 17 MiB of RAM, starts in about 10 ms and needs no other service running: no external database is
+required, and temporal history can live in the same process. On a single CPU core of a $1000 laptop (AMD Ryzen 9
+8940HX) it serves **280,000 entities per second** (14,000 query requests, 20 entities each) and over **100,000
+attribute updates (PATCH) per second** (release 0.8, in-process store persisted to disk, 2026-11). The same binary
+scales from an edge gateway to a production deployment backed by MongoDB, on amd64 and arm64.
+
+The plugin architecture lets integrators decide where data lives and how the broker talks to the world (field buses,
+robotics middleware, data spaces) while the NGSI-LD core stays unchanged. coraine follows the current version of the
+NGSI-LD specification closely and is maintained by people who work on the specification in ETSI. It is released under
+the Apache License 2.0, as multi-arch container images on quay.io and as Debian/Ubuntu packages.
+
+---
+
 ## Context-Data Awareness
 
 ### Draco
