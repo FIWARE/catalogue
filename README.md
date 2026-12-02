@@ -128,7 +128,7 @@ enables to manage context information in a highly decentralized and large-scale 
     changes on context information.
 
 The following Context Broker implementations, supporting the ETSI
-[NGSI-LD 1.3.1. API specification or higher](https://www.etsi.org/standards#page=1&search=Context%20Information&title=1&etsiNumber=1&content=1&version=1&onApproval=1&published=1&historical=1&startDate=2020-01-01&endDate=2021-11-23&harmonized=0&keyword=&TB=854&stdType=&frequency=&mandate=&collection=&sort=1)
+[NGSI-LD API specification](https://www.etsi.org/deliver/etsi_ts/104100_104199/104175/01.01.01_60/ts_104175v010101p.pdf),
 are available:
 
 -   The [Orion-LD Context Broker](https://github.com/FIWARE/context.Orion-LD) Generic Enabler is a single-process,
@@ -149,11 +149,15 @@ are available:
     
 ##### NGSI-LD Context Broker Feature Comparison
 
-The NGSI-LD Specification is regularly updated published by ETSI. The latest specification is [version 1.9.1](https://www.etsi.org/deliver/etsi_gs/CIM/001_099/009/01.09.01_60/gs_cim009v010901p.pdf) which was  published in **July 2025**. 
+The NGSI-LD Specification is published and regularly updated by ETSI TC DATA. The current version, published in
+**September 2026**, is V1.1.1 of [ETSI TS 104 175](https://www.etsi.org/deliver/etsi_ts/104100_104199/104175/01.01.01_60/ts_104175v010101p.pdf)
+(NGSI-LD Core API), [ETSI TS 104 176](https://www.etsi.org/deliver/etsi_ts/104100_104199/104176/01.01.01_60/ts_104176v010101p.pdf)
+(NGSI-LD HTTP Binding) and [ETSI TS 104 243](https://www.etsi.org/deliver/etsi_ts/104200_104299/104243/01.01.01_60/ts_104243v010101p.pdf)
+(NGSI-LD MQTT Notification Binding), with [ETSI TS 104 178](https://www.etsi.org/deliver/etsi_ts/104100_104199/104178/01.01.01_60/ts_104178v010101p.pdf)
+V1.1.1 (NGSI-LD Information Model, July 2026). They supersede ETSI GS CIM 009, whose last version was
+[V1.9.1](https://www.etsi.org/deliver/etsi_gs/CIM/001_099/009/01.09.01_60/gs_cim009v010901p.pdf) (July 2025).
 
--   A spreadsheet detailing the current compatibility of the bleeding edge development version of each context broker (Orion-LD, Scorpio, Stellio) against the features of the 1.9.1 specification can be viewed and downloaded [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vRxOjsDf3lqhwuypJ---pZN2OlqFRl0jyoTV0ewQ1WFnpe7xQary3uxRjunbgJkwQ/pub)
-    
--   An Excel file detailing the compatibility of the latest FIWARE Release of each context broker (Orion-LD, Scorpio, Stellio) against the features of the 1.9.1 specification can be downloaded [here](https://fiware.github.io/catalogue/excel/NGSI-LD%20Brokers%20Implementation%20Status.xlsx)
+-   A spreadsheet detailing the current compatibility of the bleeding edge development version of each context broker (Orion-LD, Scorpio, Stellio) against the features of ETSI GS CIM 009 V1.9.1 can be viewed and downloaded [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vRxOjsDf3lqhwuypJ---pZN2OlqFRl0jyoTV0ewQ1WFnpe7xQary3uxRjunbgJkwQ/pub)
 
 #### Core Data Connectors
 
