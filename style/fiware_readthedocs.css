@@ -495,7 +495,7 @@ li.toctree-l1.current:hover:after {
   font-weight: 500;
   padding: 4px 10px 5px 40px;
   margin: 16px 8px 0px 8px;
-  background-image: url("https://www.fiware.org/wp-content/uploads/ico_search.png") !important;
+  background-image: url("https://fiware.github.io//catalogue//ico_search.png") !important;
   background-position: 4% !important;
   background-repeat: no-repeat !important;
   width: 94%;
