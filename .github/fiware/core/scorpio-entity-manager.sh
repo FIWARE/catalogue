@@ -13,7 +13,7 @@ DATE=`git -C $REPOSITORY log -1 --format=%ai $VERSIONv | awk '{print $1}'`
 
 function dateDiff {
     CURRENTDATE=`date +"%Y-%m-%d"`
-    echo $(((`date -jf %Y-%m-%d "$CURRENTDATE" +%s` - `date -jf %Y-%m-%d "$1" +%s`)/86400))
+    echo $(((`date -d "$CURRENTDATE" +%s 2>/dev/null || date -jf %Y-%m-%d "$CURRENTDATE" +%s` - `date -d "$1" +%s 2>/dev/null || date -jf %Y-%m-%d "$1" +%s`)/86400))
 }
 echo "$SOURCE - $VERSION - $(dateDiff $DATE) days old."
 
